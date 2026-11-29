@@ -5,5 +5,5 @@ meetingTime: Saturdays, 01:00 PM
 leader: Kaushal Shrestha
 placeholder: false
 order: 4
-image: ../../assets/images/hero-kathmandu.jpg
+image: ../../assets/images/image_2026-11-29_191428233.png
 ---
