@@ -254,8 +254,10 @@ content:
           media: false
     view:
       primary: title
-      sort: date
-      order: desc
+      sort: [date]
+      default:
+        sort: date
+        order: desc
 
   - name: faith
     label: Statements of Faith
@@ -273,9 +275,9 @@ content:
         required: true
         options:
           values:
-            - name: en
+            - value: en
               label: English
-            - name: ne
+            - value: ne
               label: Nepali
       - name: translationPending
         label: Translation pending
@@ -289,7 +291,7 @@ content:
           media: false
     view:
       primary: title
-      sort: locale
+      sort: [locale]
 
   - name: covenant
     label: Church Covenant
@@ -307,9 +309,9 @@ content:
         required: true
         options:
           values:
-            - name: en
+            - value: en
               label: English
-            - name: ne
+            - value: ne
               label: Nepali
       - name: translationPending
         label: Translation pending
@@ -323,4 +325,4 @@ content:
           media: false
     view:
       primary: title
-      sort: locale
+      sort: [locale]
